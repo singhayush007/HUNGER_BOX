@@ -1,0 +1,94 @@
+.my-orders {
+    margin: 50px 0px;
+}
+
+.my-orders h2 {
+    font-size: max(2vw, 24px);
+    font-weight: 600;
+}
+
+.my-orders .container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.my-orders-empty {
+    color: #888;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.my-orders-order {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 0.8fr 1.5fr 1fr;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+    padding: 14px 20px;
+    color: #454545;
+    border: 1px solid #f0f0f0;
+    border-radius: 10px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+    transition: box-shadow 0.2s;
+}
+
+.my-orders-order:hover {
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.my-orders-order img {
+    width: 46px;
+}
+
+.order-items-text {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.order-amount {
+    font-weight: 600;
+    color: #222;
+}
+
+.order-count {
+    color: #888;
+    font-size: 13px;
+}
+
+.order-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.my-orders button {
+    border: 1px solid #FF4C24;
+    padding: 9px 0px;
+    border-radius: 6px;
+    background-color: transparent;
+    color: #FF4C24;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 500;
+    transition: background 0.2s, color 0.2s;
+}
+
+.my-orders button:hover {
+    background-color: #FF4C24;
+    color: white;
+}
+
+@media (max-width: 900px) {
+    .my-orders-order {
+        grid-template-columns: 1fr 2fr 1fr;
+        row-gap: 8px;
+        font-size: 12px;
+    }
+}
