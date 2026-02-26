@@ -3,3 +3,5 @@
 ### chore: initialize frontend with Vite and React 18
 
 ### chore: initialize admin panel with Vite
+
+### chore: setup Node.js Express backend server
