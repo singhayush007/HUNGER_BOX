@@ -5,3 +5,5 @@
 ### chore: initialize admin panel with Vite
 
 ### chore: setup Node.js Express backend server
+
+### feat: connect MongoDB Atlas database
