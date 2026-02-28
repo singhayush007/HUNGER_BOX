@@ -7,3 +7,5 @@
 ### chore: setup Node.js Express backend server
 
 ### feat: connect MongoDB Atlas database
+
+### feat: add user authentication with JWT
