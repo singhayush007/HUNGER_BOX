@@ -11,3 +11,5 @@
 ### feat: add user authentication with JWT
 
 ### feat: implement bcrypt password hashing
+
+### feat: create user registration endpoint
