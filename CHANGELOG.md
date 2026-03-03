@@ -13,3 +13,5 @@
 ### feat: implement bcrypt password hashing
 
 ### feat: create user registration endpoint
+
+### feat: create user login endpoint
