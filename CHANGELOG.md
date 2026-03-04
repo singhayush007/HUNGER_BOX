@@ -15,3 +15,5 @@
 ### feat: create user registration endpoint
 
 ### feat: create user login endpoint
+
+### feat: add auth middleware for protected routes
