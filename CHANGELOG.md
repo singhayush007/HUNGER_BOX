@@ -17,3 +17,5 @@
 ### feat: create user login endpoint
 
 ### feat: add auth middleware for protected routes
+
+### feat: create food model and mongoose schema
