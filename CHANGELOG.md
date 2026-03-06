@@ -19,3 +19,5 @@
 ### feat: add auth middleware for protected routes
 
 ### feat: create food model and mongoose schema
+
+### feat: add food listing API endpoint
