@@ -21,3 +21,5 @@
 ### feat: create food model and mongoose schema
 
 ### feat: add food listing API endpoint
+
+### feat: implement food add endpoint with multer
