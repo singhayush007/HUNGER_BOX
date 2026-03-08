@@ -23,3 +23,5 @@
 ### feat: add food listing API endpoint
 
 ### feat: implement food add endpoint with multer
+
+### feat: handle image upload for food items
