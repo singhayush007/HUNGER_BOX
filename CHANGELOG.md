@@ -25,3 +25,5 @@
 ### feat: implement food add endpoint with multer
 
 ### feat: handle image upload for food items
+
+### feat: add food remove endpoint
