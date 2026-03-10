@@ -27,3 +27,5 @@
 ### feat: handle image upload for food items
 
 ### feat: add food remove endpoint
+
+### feat: create cart model and controller
