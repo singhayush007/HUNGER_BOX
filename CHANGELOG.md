@@ -29,3 +29,5 @@
 ### feat: add food remove endpoint
 
 ### feat: create cart model and controller
+
+### feat: add add-to-cart endpoint
