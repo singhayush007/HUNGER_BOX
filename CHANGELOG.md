@@ -31,3 +31,5 @@
 ### feat: create cart model and controller
 
 ### feat: add add-to-cart endpoint
+
+### feat: add remove-from-cart endpoint
