@@ -33,3 +33,5 @@
 ### feat: add add-to-cart endpoint
 
 ### feat: add remove-from-cart endpoint
+
+### feat: implement get-cart endpoint
