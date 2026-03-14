@@ -35,3 +35,5 @@
 ### feat: add remove-from-cart endpoint
 
 ### feat: implement get-cart endpoint
+
+### feat: create order model and schema
