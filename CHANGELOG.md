@@ -37,3 +37,5 @@
 ### feat: implement get-cart endpoint
 
 ### feat: create order model and schema
+
+### feat: add place order functionality
