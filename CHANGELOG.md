@@ -39,3 +39,5 @@
 ### feat: create order model and schema
 
 ### feat: add place order functionality
+
+### feat: integrate Razorpay payment gateway
