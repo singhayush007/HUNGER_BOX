@@ -41,3 +41,5 @@
 ### feat: add place order functionality
 
 ### feat: integrate Razorpay payment gateway
+
+### feat: add HMAC-SHA256 payment verification
