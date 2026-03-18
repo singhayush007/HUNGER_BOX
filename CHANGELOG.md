@@ -43,3 +43,5 @@
 ### feat: integrate Razorpay payment gateway
 
 ### feat: add HMAC-SHA256 payment verification
+
+### feat: implement cash on delivery option
