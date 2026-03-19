@@ -45,3 +45,5 @@
 ### feat: add HMAC-SHA256 payment verification
 
 ### feat: implement cash on delivery option
+
+### feat: create admin order listing endpoint
