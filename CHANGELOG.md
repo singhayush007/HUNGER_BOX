@@ -47,3 +47,5 @@
 ### feat: implement cash on delivery option
 
 ### feat: create admin order listing endpoint
+
+### feat: add user order history endpoint
