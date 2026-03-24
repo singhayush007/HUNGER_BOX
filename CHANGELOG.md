@@ -55,3 +55,5 @@
 ### feat: setup CORS and express middleware
 
 ### feat: configure dotenv environment variables
+
+### feat: build Navbar component with branding
