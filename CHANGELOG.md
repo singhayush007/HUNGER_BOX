@@ -57,3 +57,5 @@
 ### feat: configure dotenv environment variables
 
 ### feat: build Navbar component with branding
+
+### feat: create Header banner component
