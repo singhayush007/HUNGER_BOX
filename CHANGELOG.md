@@ -59,3 +59,5 @@
 ### feat: build Navbar component with branding
 
 ### feat: create Header banner component
+
+### feat: implement ExploreMenu category filter
