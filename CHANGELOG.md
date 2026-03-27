@@ -61,3 +61,5 @@
 ### feat: create Header banner component
 
 ### feat: implement ExploreMenu category filter
+
+### feat: build FoodDisplay grid component
