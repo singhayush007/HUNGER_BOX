@@ -63,3 +63,5 @@
 ### feat: implement ExploreMenu category filter
 
 ### feat: build FoodDisplay grid component
+
+### feat: create FoodItem card with add-to-cart
