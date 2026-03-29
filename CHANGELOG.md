@@ -65,3 +65,5 @@
 ### feat: build FoodDisplay grid component
 
 ### feat: create FoodItem card with add-to-cart
+
+### feat: add StoreContext global state management
