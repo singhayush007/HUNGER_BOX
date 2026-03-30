@@ -67,3 +67,5 @@
 ### feat: create FoodItem card with add-to-cart
 
 ### feat: add StoreContext global state management
+
+### feat: implement cart page with item management
