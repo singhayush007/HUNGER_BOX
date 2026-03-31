@@ -69,3 +69,5 @@
 ### feat: add StoreContext global state management
 
 ### feat: implement cart page with item management
+
+### feat: build LoginPopup modal component
