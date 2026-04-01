@@ -71,3 +71,5 @@
 ### feat: implement cart page with item management
 
 ### feat: build LoginPopup modal component
+
+### feat: add Footer with social links
