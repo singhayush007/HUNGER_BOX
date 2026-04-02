@@ -73,3 +73,5 @@
 ### feat: build LoginPopup modal component
 
 ### feat: add Footer with social links
+
+### feat: create AppDownload section
