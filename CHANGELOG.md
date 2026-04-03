@@ -75,3 +75,5 @@
 ### feat: add Footer with social links
 
 ### feat: create AppDownload section
+
+### feat: build PlaceOrder delivery form
