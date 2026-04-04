@@ -77,3 +77,5 @@
 ### feat: create AppDownload section
 
 ### feat: build PlaceOrder delivery form
+
+### feat: integrate Razorpay checkout modal
