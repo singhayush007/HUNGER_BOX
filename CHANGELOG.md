@@ -79,3 +79,5 @@
 ### feat: build PlaceOrder delivery form
 
 ### feat: integrate Razorpay checkout modal
+
+### feat: add payment verification callback page
