@@ -85,3 +85,5 @@
 ### feat: create MyOrders order history page
 
 ### feat: add order status tracking UI
+
+### feat: implement localStorage token persistence
