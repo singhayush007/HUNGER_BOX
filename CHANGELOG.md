@@ -87,3 +87,5 @@
 ### feat: add order status tracking UI
 
 ### feat: implement localStorage token persistence
+
+### feat: add React Router navigation setup
