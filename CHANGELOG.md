@@ -89,3 +89,5 @@
 ### feat: implement localStorage token persistence
 
 ### feat: add React Router navigation setup
+
+### feat: integrate react-toastify notifications
