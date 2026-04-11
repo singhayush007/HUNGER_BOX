@@ -91,3 +91,5 @@
 ### feat: add React Router navigation setup
 
 ### feat: integrate react-toastify notifications
+
+### feat: build responsive mobile layout
