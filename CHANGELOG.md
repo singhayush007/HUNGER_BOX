@@ -93,3 +93,5 @@
 ### feat: integrate react-toastify notifications
 
 ### feat: build responsive mobile layout
+
+### feat: add cart item counter badge in navbar
