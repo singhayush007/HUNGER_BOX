@@ -95,3 +95,5 @@
 ### feat: build responsive mobile layout
 
 ### feat: add cart item counter badge in navbar
+
+### feat: build admin panel navbar component
