@@ -97,3 +97,5 @@
 ### feat: add cart item counter badge in navbar
 
 ### feat: build admin panel navbar component
+
+### feat: create admin sidebar navigation
