@@ -107,3 +107,5 @@
 ### feat: add order management dashboard
 
 ### feat: implement order status dropdown
+
+### feat: add food image preview on upload
