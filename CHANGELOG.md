@@ -109,3 +109,5 @@
 ### feat: implement order status dropdown
 
 ### feat: add food image preview on upload
+
+### feat: add functional search bar in navbar
