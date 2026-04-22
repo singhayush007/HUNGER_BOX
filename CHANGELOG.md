@@ -113,3 +113,5 @@
 ### feat: add functional search bar in navbar
 
 ### feat: implement real-time food search filter
+
+### feat: add shimmer skeleton for food display
