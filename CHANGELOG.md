@@ -115,3 +115,5 @@
 ### feat: implement real-time food search filter
 
 ### feat: add shimmer skeleton for food display
+
+### feat: create 404 Not Found page
