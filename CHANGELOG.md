@@ -117,3 +117,5 @@
 ### feat: add shimmer skeleton for food display
 
 ### feat: create 404 Not Found page
+
+### feat: add scroll-to-top on route change
