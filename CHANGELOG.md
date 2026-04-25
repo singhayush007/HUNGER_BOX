@@ -119,3 +119,5 @@
 ### feat: create 404 Not Found page
 
 ### feat: add scroll-to-top on route change
+
+### feat: implement empty cart state UI
