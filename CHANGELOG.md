@@ -121,3 +121,5 @@
 ### feat: add scroll-to-top on route change
 
 ### feat: implement empty cart state UI
+
+### feat: add color-coded order status badges
