@@ -123,3 +123,5 @@
 ### feat: implement empty cart state UI
 
 ### feat: add color-coded order status badges
+
+### feat: add loading state on login button
