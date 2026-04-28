@@ -125,3 +125,5 @@
 ### feat: add color-coded order status badges
 
 ### feat: add loading state on login button
+
+### feat: add delete confirmation in admin list
