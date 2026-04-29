@@ -127,3 +127,5 @@
 ### feat: add loading state on login button
 
 ### feat: add delete confirmation in admin list
+
+### feat: add loading state on Add Item submit
