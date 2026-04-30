@@ -129,3 +129,5 @@
 ### feat: add delete confirmation in admin list
 
 ### feat: add loading state on Add Item submit
+
+### fix: update MongoDB URI to use env variable
