@@ -133,3 +133,5 @@
 ### fix: update MongoDB URI to use env variable
 
 ### fix: replace Stripe with Razorpay
+
+### fix: change currency from USD to INR
