@@ -137,3 +137,5 @@
 ### fix: change currency from USD to INR
 
 ### fix: update delivery charge to INR
+
+### fix: remove hardcoded MongoDB URI
