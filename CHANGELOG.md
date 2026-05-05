@@ -139,3 +139,5 @@
 ### fix: update delivery charge to INR
 
 ### fix: remove hardcoded MongoDB URI
+
+### style: rename app from Tomato to HungerBox
