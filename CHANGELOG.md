@@ -141,3 +141,5 @@
 ### fix: remove hardcoded MongoDB URI
 
 ### style: rename app from Tomato to HungerBox
+
+### style: update navbar to text-based logo
