@@ -143,3 +143,5 @@
 ### style: rename app from Tomato to HungerBox
 
 ### style: update navbar to text-based logo
+
+### style: update footer logo and copyright
