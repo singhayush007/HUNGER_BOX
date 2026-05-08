@@ -145,3 +145,5 @@
 ### style: update navbar to text-based logo
 
 ### style: update footer logo and copyright
+
+### style: improve MyOrders card design
