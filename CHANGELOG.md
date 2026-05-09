@@ -147,3 +147,5 @@
 ### style: update footer logo and copyright
 
 ### style: improve MyOrders card design
+
+### style: polish cart page empty state
