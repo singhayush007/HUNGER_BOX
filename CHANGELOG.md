@@ -149,3 +149,5 @@
 ### style: improve MyOrders card design
 
 ### style: polish cart page empty state
+
+### style: add hover effects on order cards
