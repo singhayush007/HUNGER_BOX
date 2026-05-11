@@ -151,3 +151,5 @@
 ### style: polish cart page empty state
 
 ### style: add hover effects on order cards
+
+### style: update admin panel currency to INR
