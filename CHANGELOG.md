@@ -153,3 +153,5 @@
 ### style: add hover effects on order cards
 
 ### style: update admin panel currency to INR
+
+### style: improve food item card hover effect
