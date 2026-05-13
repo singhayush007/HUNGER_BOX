@@ -155,3 +155,5 @@
 ### style: update admin panel currency to INR
 
 ### style: improve food item card hover effect
+
+### style: add smooth transitions to buttons
