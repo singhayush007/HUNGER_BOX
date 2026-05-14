@@ -157,3 +157,5 @@
 ### style: improve food item card hover effect
 
 ### style: add smooth transitions to buttons
+
+### refactor: improve order controller logic
