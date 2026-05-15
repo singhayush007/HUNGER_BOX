@@ -159,3 +159,5 @@
 ### style: add smooth transitions to buttons
 
 ### refactor: improve order controller logic
+
+### refactor: clean up food controller
