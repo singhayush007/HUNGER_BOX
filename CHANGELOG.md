@@ -161,3 +161,5 @@
 ### refactor: improve order controller logic
 
 ### refactor: clean up food controller
+
+### refactor: optimize cart state management
