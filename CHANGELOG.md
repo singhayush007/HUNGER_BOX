@@ -163,3 +163,5 @@
 ### refactor: clean up food controller
 
 ### refactor: optimize cart state management
+
+### refactor: improve auth middleware response
