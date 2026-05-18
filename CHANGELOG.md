@@ -165,3 +165,5 @@
 ### refactor: optimize cart state management
 
 ### refactor: improve auth middleware response
+
+### refactor: clean up console.log statements
