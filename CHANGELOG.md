@@ -167,3 +167,5 @@
 ### refactor: improve auth middleware response
 
 ### refactor: clean up console.log statements
+
+### refactor: simplify PlaceOrder component
