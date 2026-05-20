@@ -169,3 +169,5 @@
 ### refactor: clean up console.log statements
 
 ### refactor: simplify PlaceOrder component
+
+### perf: add foodLoading state for UX
