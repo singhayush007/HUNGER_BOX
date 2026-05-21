@@ -171,3 +171,5 @@
 ### refactor: simplify PlaceOrder component
 
 ### perf: add foodLoading state for UX
+
+### perf: optimize FoodDisplay render logic
