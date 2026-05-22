@@ -173,3 +173,5 @@
 ### perf: add foodLoading state for UX
 
 ### perf: optimize FoodDisplay render logic
+
+### perf: use GPU-friendly skeleton animation
