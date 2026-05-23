@@ -175,3 +175,5 @@
 ### perf: optimize FoodDisplay render logic
 
 ### perf: use GPU-friendly skeleton animation
+
+### docs: add comprehensive README
