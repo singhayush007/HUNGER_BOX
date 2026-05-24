@@ -177,3 +177,5 @@
 ### perf: use GPU-friendly skeleton animation
 
 ### docs: add comprehensive README
+
+### docs: add environment variables guide
