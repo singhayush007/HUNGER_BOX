@@ -179,3 +179,5 @@
 ### docs: add comprehensive README
 
 ### docs: add environment variables guide
+
+### docs: add Razorpay integration guide
