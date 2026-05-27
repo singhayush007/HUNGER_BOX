@@ -183,3 +183,5 @@
 ### docs: add Razorpay integration guide
 
 ### docs: add deployment instructions
+
+### docs: update README with project screenshots
