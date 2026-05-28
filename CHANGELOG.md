@@ -185,3 +185,5 @@
 ### docs: add deployment instructions
 
 ### docs: update README with project screenshots
+
+### chore: remove Stripe package
