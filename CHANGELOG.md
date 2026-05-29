@@ -187,3 +187,5 @@
 ### docs: update README with project screenshots
 
 ### chore: remove Stripe package
+
+### chore: install razorpay package
