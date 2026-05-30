@@ -189,3 +189,5 @@
 ### chore: remove Stripe package
 
 ### chore: install razorpay package
+
+### chore: add .gitignore for secrets
