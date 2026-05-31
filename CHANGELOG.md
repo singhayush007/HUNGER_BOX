@@ -191,3 +191,5 @@
 ### chore: install razorpay package
 
 ### chore: add .gitignore for secrets
+
+### chore: update package.json scripts
