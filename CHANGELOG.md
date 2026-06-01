@@ -193,3 +193,5 @@
 ### chore: add .gitignore for secrets
 
 ### chore: update package.json scripts
+
+### release: HungerBox v1.0.0 production ready
